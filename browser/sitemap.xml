@@ -2,337 +2,349 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.zetsapp.com/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/about</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.zetsapp.com/partners</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.zetsapp.com/case-studies</loc>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/services</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/services/custom-software-development</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/services/ai-development</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/services/saas-products</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/services/web-app-development</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/services/ai-automation</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/services/mobile-app-development</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/services/software-outsourcing</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/services/hire-dedicated-developers</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/services/enterprise-software-development</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/services/healthcare-software-development</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/services/fintech-software-development</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/services/hire-react-developers</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/services/hire-dotnet-developers</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/services/hire-python-developers</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/services/hire-flutter-developers</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/services/education-software-development</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/services/construction-software-development</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/services/logistics-software-development</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/services/real-estate-software-development</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/services/desktop-app-development</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/services/mvp-development</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/services/website-development</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/services/ecommerce-development</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/services/ui-ux-design-services</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/services/cloud-devops-services</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/services/rag-development</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/services/full-stack-development</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/services/hire-developers-dubai</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/services/hire-developers-uk</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/services/hire-developers-usa</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/services/ai-agent-development</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/services/mcp-server-development</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/services/voice-ai-agent-development</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/services/custom-llm-development</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/services/ai-security-governance</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/services/robotics-software-development</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/services/computer-vision-development</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/services/ai-data-engineering</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/services/legacy-application-modernization</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/services/edge-ai-iot-development</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/services/digital-marketing-services</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/services/seo-services</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/services/it-staffing-services</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/services/recruitment-process-outsourcing</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/services/managed-service-provider-msp</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/services/global-capability-center-setup</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/services/proposal-writing-services</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/contact</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/locations</loc>
-    <lastmod>2026-10-02</lastmod>
+    <lastmod>2026-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/locations/dubai</loc>
-    <lastmod>2026-10-02</lastmod>
+    <lastmod>2026-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/locations/london</loc>
-    <lastmod>2026-10-02</lastmod>
+    <lastmod>2026-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/locations/united-states</loc>
-    <lastmod>2026-10-02</lastmod>
+    <lastmod>2026-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/software</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -572,259 +584,259 @@
   </url>
   <url>
     <loc>https://www.zetsapp.com/answers</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/glossary</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/glossary/what-is-an-ai-receptionist</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/glossary/what-is-a-virtual-receptionist</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/glossary/what-is-an-answering-service</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/glossary/what-is-ivr</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/glossary/what-is-conditional-call-forwarding</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/glossary/what-is-missed-call-text-back</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/glossary/what-is-an-ai-voice-agent</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/glossary/what-is-voip</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/glossary/what-is-sip-trunking</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/glossary/what-is-speed-to-lead</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/glossary/what-is-the-whatsapp-business-api</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/glossary/what-is-a-chatbot</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/glossary/what-is-conversational-ai</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/glossary/what-is-rag</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/glossary/what-is-an-llm</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/glossary/what-is-a-crm</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/glossary/what-is-a-sales-pipeline</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/glossary/what-is-lead-scoring</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/glossary/what-is-lead-nurturing</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/glossary/what-is-no-show-rate</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/glossary/what-is-cmms</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/glossary/what-is-eam</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/glossary/what-is-a-work-order</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/glossary/what-is-preventive-maintenance</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/glossary/what-is-predictive-maintenance</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/glossary/what-is-condition-based-maintenance</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/glossary/what-is-mttr</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/glossary/what-is-mtbf</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/glossary/what-is-pm-compliance</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/glossary/what-is-oee</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/glossary/what-is-field-service-management</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/glossary/what-is-content-security-policy</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/glossary/what-is-hsts</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/glossary/what-are-http-security-headers</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/glossary/what-is-clickjacking</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/glossary/what-is-dmarc</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/glossary/what-is-spf-record</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/glossary/what-is-a-passkey</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/glossary/what-is-the-owasp-top-10</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/glossary/what-is-hipaa</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/glossary/what-is-tcpa</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -962,271 +974,67 @@
   </url>
   <url>
     <loc>https://www.zetsapp.com/tools</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-11-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.zetsapp.com/tools/missed-call-revenue-calculator</loc>
-    <lastmod>2026-10-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.zetsapp.com/tools/equipment-downtime-cost-calculator</loc>
-    <lastmod>2026-10-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://www.zetsapp.com/tools/website-security-audit</loc>
-    <lastmod>2026-10-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.zetsapp.com/tools/color-palette-generator</loc>
-    <lastmod>2026-10-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.zetsapp.com/tools/qr-code-generator</loc>
-    <lastmod>2026-10-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.zetsapp.com/tools/sitemap-generator</loc>
-    <lastmod>2026-10-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.zetsapp.com/tools/portfolio-generator</loc>
-    <lastmod>2026-10-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.zetsapp.com/tools/bmi-calculator</loc>
-    <lastmod>2026-10-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.zetsapp.com/tools/medication-interaction-checker</loc>
-    <lastmod>2026-10-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.zetsapp.com/tools/app-health-risk-assessment</loc>
-    <lastmod>2026-10-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.zetsapp.com/tools/bp-tracker</loc>
-    <lastmod>2026-10-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.zetsapp.com/tools/mortgage-calculator</loc>
-    <lastmod>2026-10-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.zetsapp.com/tools/rental-calculator</loc>
-    <lastmod>2026-10-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.zetsapp.com/tools/affordability-calculator</loc>
-    <lastmod>2026-10-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.zetsapp.com/tools/stamp-duty-calculator</loc>
-    <lastmod>2026-10-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.zetsapp.com/tools/rent-vs-buy-calculator</loc>
-    <lastmod>2026-10-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.zetsapp.com/tools/compound-interest-calculator</loc>
-    <lastmod>2026-10-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.zetsapp.com/tools/sip-calculator</loc>
-    <lastmod>2026-10-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.zetsapp.com/tools/loan-calculator</loc>
-    <lastmod>2026-10-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.zetsapp.com/tools/gst-calculator</loc>
-    <lastmod>2026-10-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.zetsapp.com/tools/retirement-calculator</loc>
-    <lastmod>2026-10-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.zetsapp.com/tools/scientific-calculator</loc>
-    <lastmod>2026-10-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.zetsapp.com/tools/plagiarism-checker</loc>
-    <lastmod>2026-10-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.zetsapp.com/tools/legal-documents</loc>
-    <lastmod>2026-10-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.zetsapp.com/tools/business-registration</loc>
-    <lastmod>2026-10-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.zetsapp.com/tools/privacy-generator</loc>
-    <lastmod>2026-10-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.zetsapp.com/tools/cost-estimator</loc>
-    <lastmod>2026-10-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.zetsapp.com/tools/youtube-downloader</loc>
-    <lastmod>2026-10-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.zetsapp.com/tools/material-calculator</loc>
-    <lastmod>2026-10-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.zetsapp.com/tools/unit-converter</loc>
-    <lastmod>2026-10-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.zetsapp.com/tools/structural-load-calculator</loc>
-    <lastmod>2026-10-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.zetsapp.com/tools/soil-foundation-calculator</loc>
-    <lastmod>2026-10-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.zetsapp.com/tools/eeat-signal-checker</loc>
-    <lastmod>2026-10-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.zetsapp.com/tools/html-viewer</loc>
-    <lastmod>2026-10-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.zetsapp.com/tools/transformer-explainer</loc>
-    <lastmod>2026-10-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.zetsapp.com/tools/ai-workflow-builder</loc>
-    <lastmod>2026-10-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.zetsapp.com/tools/simple-analytics-dashboard</loc>
-    <lastmod>2026-10-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.zetsapp.com/tools/advanced-template-builder</loc>
-    <lastmod>2026-10-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.zetsapp.com/tools/onsite-construction-platform</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/tools/ai-citation-audit</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-11-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.zetsapp.com/tools/eeat-signal-checker</loc>
+    <lastmod>2026-11-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.zetsapp.com/tools/sitemap-generator</loc>
+    <lastmod>2026-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/tools/ai-disclaimer-generator</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-11-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.zetsapp.com/tools/missed-call-revenue-calculator</loc>
+    <lastmod>2026-11-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.zetsapp.com/tools/equipment-downtime-cost-calculator</loc>
+    <lastmod>2026-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/web-apps</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/mobile-apps</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blogs</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1490,553 +1298,553 @@
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/enterprise-rag-how-to-build-accurate-private-ai-systems</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/ai-agents-for-business-use-cases-implementation-guide-roi-in-2026</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/how-microchips-are-made-the-complete-cpu-fabrication-process-step-by-step</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/how-hard-disk-drives-work-inside-the-spinning-metal-that-still-stores-most-of-the-internet</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/how-gpus-actually-work-the-nvidia-ga102-architecture-decoded-inside-the-rtx-3090</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/the-shift-to-cloud-30-architecting-low-latency-apps-with-distilled-on-device-ai</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/move-over-prompt-engineering-agentic-orchestration-is-the-new-coding-skill</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/physical-intelligence-how-vla-models-are-giving-robots-a-human-sense-of-sight</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/beyond-the-prompt-why-2026-is-the-year-of-agentic-ai-and-how-to-build-one</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/cpu-vs-gpu-vs-tpu-why-the-same-code-runs-completely-differently-on-each-chip</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/what-makes-claude-architecturally-different-from-gpt-4o-gemini</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/biological-language-models-ai-that-reads-writes-the-genome</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/llm-agentic-workflows-multi-agent-frameworks-that-actually-ship-to-production</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/advanced-rag-stop-hallucinations-with-reranking-hybrid-search-query-rewriting</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/how-http-really-works-url-dns-tcp-tls-the-full-request-journey</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/your-brain-is-about-to-get-a-software-update-inside-the-next-generation-of-brain-computer-interface-technology</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/how-to-design-a-chat-system-that-scales-to-millions-of-users</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/sql-query-optimization-execution-order-sargable-indexes</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/reverse-proxy-vs-forward-proxy-complete-expert-guide</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/grpc-explained-why-microservices-chose-protocol-buffers-over-rest</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/kubernetes-explained-architecture-pods-when-to-actually-use-it</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/vector-database-expert-guide-hnsw-rag-the-ai-data-layer</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/docker-expert-guide-2026</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/linear-algebra-for-ai-svd-eigendecomposition-transformers-explained</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/llm-memory-how-to-give-ai-a-persistent-memory</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/the-perceptron-mathematical-mastery-from-first-principles</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/claude-code-features-12-power-features-that-change-how-you-build</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/9-core-ai-concepts-every-engineer-must-know</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/data-lakehouse-explained</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/graphql-explained-when-to-use-it-and-when-rest-is-still-better</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/gradient-descent-explained-the-algorithm-that-trains-every-ai-model</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/linear-regression-explained-from-hello-world-to-production-ready-models</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/pca-explained-from-zero-to-mastery-in-one-deep-dive</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/markov-chains-the-strange-math-behind-google-chatgpt-nuclear-bombs</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/how-gpus-run-36-trillion-calculationssec</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/antimatter-explained-the-mystery-that-shouldnt-let-us-exist</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/how-diffusion-models-work-the-physics-behind-ai-image-video-generation</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/ssl-certificates-explained-how-https-stops-man-in-the-middle-attacks-cold</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/multi-layer-perceptrons-where-llms-hide-their-knowledge</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/the-attention-mechanism-heart-of-every-transformer</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/inside-the-transformer-how-gpt-actually-processes-language</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/backpropagation-explained-the-algorithm-that-teaches-neural-networks</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/gradient-descent-explained-how-neural-networks-actually-learn</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/neural-networks-explained-the-math-behind-machine-learning-magic</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/llms-as-probability-machines-the-elegance-of-next-token-prediction</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/how-openai-runs-800-million-users-on-a-single-postgresql-database</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/model-context-protocol-mcp-the-standard-that-finally-lets-ai-agents-do-things</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/rag-explained-build-a-retrieval-augmented-generation-pipeline-that-actually-works</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/langchain-vs-langgraph-the-real-difference-nobody-explains-clearly</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/the-6-llm-parameters-that-actually-control-what-your-ai-says-1</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/data-pipelines-explained-the-complete-guide-from-raw-data-to-business-intelligence</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/message-queue-architecture-from-ibm-mq-to-apache-kafka-and-pulsar</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/7-database-scaling-strategies-every-engineer-must-know-before-its-too-late</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/concurrency-vs-parallelism-the-difference-that-separates-good-engineers-from-great-ones</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/session-vs-jwt-authentication-the-definitive-engineers-guide-to-choosing-right-and-not-regretting-it</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/how-the-internet-works-the-complete-technical-guide-from-arpanet-to-tcpip</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/http10-to-http3-the-complete-evolution-of-the-webs-most-important-protocol</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/how-search-engines-work-the-complete-technical-guide-crawling-indexing-ranking</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/generative-ai-for-developers-the-complete-guide-from-zero-to-production</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/network-protocols-explained-the-8-hidden-engines-powering-the-internet</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/production-ready-web-app-architecture-every-layer-explained-the-complete-blueprint</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/big-o-notation-explained-why-your-code-gets-slow-and-how-to-fix-it</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/api-pagination-explained-why-your-app-slows-down-at-scale-and-how-to-fix-it</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/apis-vs-sdks-whats-the-real-difference-and-when-to-use-each</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/docker-explained-building-deploying-and-scaling-apps-in-2026</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/how-garbage-collection-works-in-2026-advanced-memory-management-in-java-python-and-go</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/building-fault-tolerant-systems-in-2026-the-complete-production-playbook</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/the-most-popular-open-source-ai-stack-in-2026-what-top-developers-are-actually-shipping</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/ai-agents-explained-the-new-paradigm-thats-replacing-traditional-software-in-2026</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/model-context-protocol-mcp-explained-the-universal-standard-connecting-ai-to-your-data-and-tools</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/oauth-2-explained-secure-delegated-access-without-sharing-passwords</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/single-sign-on-sso-explained-how-it-secures-and-simplifies-logins</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/microservices-architecture-explained-when-and-how-to-use-it-effectively</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/6-killer-tools-to-turn-code-into-architectural-diagrams-boost-your-documentation-game</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/the-technical-magic-behind-chatgpt-how-it-works-and-why-it-exploded</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/understanding-rate-limiters-in-system-design-controlling-api-requests-for-stability</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/why-linkedin-netflix-and-uber-use-apache-kafka-handling-billions-of-messages</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/cap-base-solid-kiss</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/ssh-explained-how-every-secure-remote-connection-actually-works-under-the-hood</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/load-balancers-explained-the-complete-guide-every-developer-actually-needs</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/mastering-system-design-interviews-a-4-step-framework-that-works</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/the-linux-boot-process-explained-from-power-button-to-fully-functional-system</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/how-https-works-securing-your-web-traffic-like-a-pro</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/top-6-popular-api-architecture-styles-choosing-the-right-one-for-your-project</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/why-kafka-is-blazing-fast-unpacking-sequential-io-and-zero-copy-magic</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/restful-apis-demystified-building-the-backbone-of-modern-web-communication</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/kubernetes-explained-mastering-container-orchestration-like-a-pro</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/data-management-and-scalability-in-distributed-systems-building-high-performance-foundations</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/how-url-shorteners-like-bitly-work-scaling-millions-of-links-in-seconds</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/how-key-value-stores-handle-massive-data-scaling-shopping-carts-and-chat-apps</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/designing-a-scalable-web-crawler-how-to-collect-billions-of-pages-for-ai-data</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.zetsapp.com/blog/transformer-architecture-explained-how-attention-changed-ai</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
