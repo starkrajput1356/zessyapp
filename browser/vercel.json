@@ -120,7 +120,7 @@
       "destination": "/index.csr.html"
     },
     {
-      "source": "/:section(answers|blog|blogs|glossary|locations|services|software|solutions|tools|news|admin)/:rest*",
+      "source": "/:section(answers|blog|blogs|glossary|locations|services|software|solutions|tools|news|admin|meet)/:rest*",
       "destination": "/index.csr.html"
     }
   ],
