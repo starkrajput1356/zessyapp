@@ -66,6 +66,11 @@ ZetsApp helps businesses **build**, **buy**, and **compare** software:
 - [Managed Service Provider (MSP)](https://www.zetsapp.com/services/managed-service-provider-msp): Contingent workforce programme: suppliers, rates, compliance, timesheets, VMS.
 - [Global Capability Center Setup](https://www.zetsapp.com/services/global-capability-center-setup): Build-operate-transfer offshore teams in India.
 - [Proposal Writing & RFP Response](https://www.zetsapp.com/services/proposal-writing-services): Compliance matrix, technical approach and designed submission-ready proposals.
+- [Employer of Record & Global Payroll](https://www.zetsapp.com/services/employer-of-record-payroll): Hire full-time staff in a country without a local entity; compliant contracts, payroll and benefits.
+- [Executive Search](https://www.zetsapp.com/services/executive-search): Retained search for CTOs, engineering, product and business leaders with market mapping and structured assessment.
+- [HR Outsourcing](https://www.zetsapp.com/services/hr-outsourcing-services): Onboarding, payroll administration, policies, compliance and HRMS set-up run by a named HR partner.
+- [Corporate Training & AI Upskilling](https://www.zetsapp.com/services/corporate-training-upskilling): Role-based AI, data and cloud programmes taught by practising engineers on your own workflows.
+- [Risk, Fraud & Compliance Intelligence](https://www.zetsapp.com/services/risk-fraud-intelligence): Fraud scoring, KYC/KYB automation, transaction monitoring and case management with explainable alerts.
 - [Hire Developers in Dubai](https://www.zetsapp.com/services/hire-developers-dubai): Full-stack, AI, RAG, and mobile engineers for UAE clients.
 - [Hire Developers in the UK](https://www.zetsapp.com/services/hire-developers-uk): GDPR-safe, IR35-friendly developers for UK and EU clients.
 - [Hire Developers in the USA](https://www.zetsapp.com/services/hire-developers-usa): HIPAA / SOC 2-aware developers for US clients with USD invoicing.

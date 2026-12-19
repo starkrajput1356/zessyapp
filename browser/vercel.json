@@ -112,7 +112,11 @@
       "destination": "https://zetsy.runasp.net/api/news/indexnow-key.txt"
     },
     {
-      "source": "/:page(about|case-studies|partners|answers|blogs|contact|glossary|locations|mobile-apps|web-apps|privacy-policy|security|services|software|solutions|terms-of-service|tools|news|login|admin)",
+      "source": "/:page(about|case-studies|partners|answers|blogs|contact|glossary|locations|mobile-apps|web-apps|privacy-policy|security|services|software|solutions|terms-of-service|tools|news)",
+      "destination": "/index.csr.html"
+    },
+    {
+      "source": "/ops-e3e4902d38b8aeafb4114309/:rest*",
       "destination": "/index.csr.html"
     },
     {
@@ -120,11 +124,19 @@
       "destination": "/index.csr.html"
     },
     {
-      "source": "/:section(answers|blog|blogs|glossary|locations|services|software|solutions|tools|news|admin|meet)/:rest*",
+      "source": "/:section(answers|blog|blogs|glossary|locations|services|software|solutions|tools|news|meet)/:rest*",
       "destination": "/index.csr.html"
     }
   ],
   "headers": [
+    {
+      "source": "/ops-e3e4902d38b8aeafb4114309/:rest*",
+      "headers": [
+        { "key": "X-Robots-Tag", "value": "noindex, nofollow, noarchive" },
+        { "key": "Cache-Control", "value": "no-store" },
+        { "key": "Referrer-Policy", "value": "no-referrer" }
+      ]
+    },
     {
       "source": "/.well-known/security.txt",
       "headers": [
