@@ -1,6 +1,8 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "redirects": [
+    { "source": "/products/:slug*", "destination": "/software", "permanent": true },
+    { "source": "/free-consultation", "destination": "/contact", "permanent": true },
     {
       "source": "/tools/:slug(color-palette-generator|qr-code-generator|portfolio-generator|bmi-calculator|medication-interaction-checker|app-health-risk-assessment|bp-tracker|mortgage-calculator|rental-calculator|affordability-calculator|stamp-duty-calculator|rent-vs-buy-calculator|compound-interest-calculator|sip-calculator|loan-calculator|gst-calculator|retirement-calculator|scientific-calculator|plagiarism-checker|legal-documents|business-registration|privacy-generator|cost-estimator|youtube-downloader|material-calculator|unit-converter|structural-load-calculator|soil-foundation-calculator|html-viewer|transformer-explainer|ai-workflow-builder|simple-analytics-dashboard|advanced-template-builder|onsite-construction-platform|docx-to-pdf|pdf-converter|text-extractor|file-converter|table-extractor|media-extractor)",
       "destination": "/tools",
@@ -124,7 +126,7 @@
       "destination": "/index.csr.html"
     },
     {
-      "source": "/:section(answers|blog|blogs|glossary|locations|services|software|solutions|tools|news|meet)/:rest*",
+      "source": "/:section(answers|blog|blogs|glossary|locations|services|software|solutions|tools|news|meet|team)/:rest*",
       "destination": "/index.csr.html"
     }
   ],
@@ -134,6 +136,21 @@
       "headers": [
         { "key": "X-Robots-Tag", "value": "noindex, nofollow, noarchive" },
         { "key": "Cache-Control", "value": "no-store" },
+        { "key": "Referrer-Policy", "value": "no-referrer" }
+      ]
+    },
+    {
+      "source": "/team/:key*",
+      "headers": [
+        { "key": "X-Robots-Tag", "value": "noindex, nofollow, noarchive" },
+        { "key": "Cache-Control", "value": "no-store" },
+        { "key": "Referrer-Policy", "value": "no-referrer" }
+      ]
+    },
+    {
+      "source": "/meet/:code*",
+      "headers": [
+        { "key": "X-Robots-Tag", "value": "noindex, nofollow, noarchive" },
         { "key": "Referrer-Policy", "value": "no-referrer" }
       ]
     },

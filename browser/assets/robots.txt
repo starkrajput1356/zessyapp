@@ -1,6 +1,6 @@
 # =========================================
 # ZetsApp.com - robots.txt
-# Last Updated: 2026-10-18
+# Last Updated: 2026-12-22
 # =========================================
 
 # Allow all search engine crawlers
@@ -18,14 +18,9 @@ Disallow: /settings/
 Disallow: /api/
 
 # ---- Block Duplicate / Utility URLs ----
-Disallow: /*?ref=*
-Disallow: /*?utm_source=*
-Disallow: /*?utm_medium=*
-Disallow: /*?utm_campaign=*
-Disallow: /*?source=*
 Disallow: /*?preview=*
 
-# NOTE: /home/contact is the canonical lead page — it must stay crawlable.
+# ref/utm links are NOT blocked: Google must crawl them to credit the link to the canonical URL.
 
 # ---- Allow Static Assets ----
 Allow: /assets/

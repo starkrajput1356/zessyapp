@@ -74,6 +74,24 @@ ZetsApp helps businesses **build**, **buy**, and **compare** software:
 - [Hire Developers in Dubai](https://www.zetsapp.com/services/hire-developers-dubai): Full-stack, AI, RAG, and mobile engineers for UAE clients.
 - [Hire Developers in the UK](https://www.zetsapp.com/services/hire-developers-uk): GDPR-safe, IR35-friendly developers for UK and EU clients.
 - [Hire Developers in the USA](https://www.zetsapp.com/services/hire-developers-usa): HIPAA / SOC 2-aware developers for US clients with USD invoicing.
+- [Cloud & DevOps Services](https://www.zetsapp.com/services/cloud-devops-services): ZetsApp delivers cloud and DevOps services — AWS/Azure/GCP migration, Kubernetes, CI/CD automation, infrastructure as code, monitoring.
+- [Construction Software Development Company](https://www.zetsapp.com/services/construction-software-development): ZetsApp builds construction software — project and site management, estimating, bidding, field apps.
+- [Desktop Application Development Services](https://www.zetsapp.com/services/desktop-app-development): ZetsApp builds custom desktop applications for Windows, macOS, and Linux using Electron, .NET/WPF, Qt/C++.
+- [E-Commerce Development Services](https://www.zetsapp.com/services/ecommerce-development): ZetsApp builds e-commerce stores, marketplaces, and B2B portals — fast, secure, SEO-ready platforms with payments, inventory.
+- [Education & School Software Development Company](https://www.zetsapp.com/services/education-software-development): ZetsApp builds school ERP, student information systems, LMS, and education apps — admissions, fees, attendance, exams.
+- [Enterprise Software Development Company](https://www.zetsapp.com/services/enterprise-software-development): ZetsApp builds secure, scalable enterprise software — ERP, CRM, workflow, and integration platforms — engineered for compliance.
+- [Fintech Software Development Company](https://www.zetsapp.com/services/fintech-software-development): ZetsApp builds secure fintech software and apps — digital banking, payments, lending, wallets, and trading platforms — engineered for compliance.
+- [Healthcare Software Development Company](https://www.zetsapp.com/services/healthcare-software-development): ZetsApp builds HIPAA-compliant healthcare software — EHR/EMR, telehealth, practice management, and medical apps — engineered for security.
+- [Hire Dedicated Developers](https://www.zetsapp.com/services/hire-dedicated-developers): Hire dedicated developers from ZetsApp — vetted React, Angular, .NET, Node, Python, Flutter, and AI engineers. Flexible monthly contracts.
+- [Hire .NET Developers](https://www.zetsapp.com/services/hire-dotnet-developers): Hire dedicated .NET / C# developers from ZetsApp — senior ASP.NET Core, Blazor, and Azure engineers for secure.
+- [Hire Flutter Developers](https://www.zetsapp.com/services/hire-flutter-developers): Hire dedicated Flutter developers from ZetsApp — senior engineers building one beautiful codebase for iOS and Android. Fast.
+- [Hire Python Developers](https://www.zetsapp.com/services/hire-python-developers): Hire dedicated Python developers from ZetsApp — senior Django, FastAPI, data, and AI/ML engineers for backends, automation.
+- [Hire React Developers](https://www.zetsapp.com/services/hire-react-developers): Hire dedicated React and React Native developers from ZetsApp — senior, vetted engineers for fast, scalable SPAs, Next.js apps.
+- [Logistics & Supply Chain Software Development Company](https://www.zetsapp.com/services/logistics-software-development): ZetsApp builds logistics software — transport management, fleet tracking, warehouse and inventory systems.
+- [MVP Development Services for Startups](https://www.zetsapp.com/services/mvp-development): ZetsApp builds startup MVPs in 6–12 weeks — validate your idea, impress investors.
+- [Real Estate & PropTech Software Development Company](https://www.zetsapp.com/services/real-estate-software-development): ZetsApp builds real estate software — property management, listing portals, CRM for brokers, tenant apps.
+- [Software Development Outsourcing Company](https://www.zetsapp.com/services/software-outsourcing): Outsource software development to ZetsApp — dedicated teams, staff augmentation, and full-project delivery with senior engineers.
+- [UI/UX Design Services](https://www.zetsapp.com/services/ui-ux-design-services): ZetsApp delivers UI/UX design services — user research, wireframes, interactive prototypes, and design systems that make software intuitive.
 - [Contact / Hire Us](https://www.zetsapp.com/contact): Start a project or request a quote.
 
 ## Regional Presence
