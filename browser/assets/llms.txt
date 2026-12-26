@@ -1,16 +1,26 @@
 # ZetsApp
 
-> ZetsApp builds and sells custom software, AI solutions, and ready-to-use SaaS products for startups and enterprises. We also publish in-depth engineering guides and host a directory of business software with pricing, features, and reviews.
+> ZetsApp is a software company that builds custom web, mobile and AI systems and sells its own business platforms (school ERP, logistics, ERP, CRM, construction, inventory, documents, maintenance, AI phone and chat assistants). It also provides digital marketing, SEO and IT staffing services, free business tools, and engineering guides.
 
 ZetsApp helps businesses **build**, **buy**, and **compare** software:
 - Custom software development (web & mobile apps)
 - AI & machine learning services (LLM apps, AI agents, RAG pipelines)
 - AI automation for business workflows and processes
 - SaaS products ready to adopt today
-- A searchable directory of business software (CRM, HR, security, AI, collaboration, and more)
+- Free tools for website security, AI search visibility and ROI estimates
+
+## Quick facts
+- Two ways to buy: commission custom software, or adopt a ZetsApp product and extend it.
+- Markets served: UAE, United Kingdom and Europe, United States, and remote delivery elsewhere.
+- Code ownership: clients own custom deliverables once paid for, unless the statement of work says otherwise.
+- Ratings: ZetsApp publishes no star ratings for its products until verified reviews exist.
+- Certifications: the site describes security practices and does not claim a SOC 2 or ISO 27001 certificate.
 
 ## About
-- [About ZetsApp](https://www.zetsapp.com/about): Who we are, how we ship, and where we work — company positioning, engineering process, and compliance posture (GDPR, HIPAA, SOC 2).
+- [About ZetsApp](https://www.zetsapp.com/about): Who we are, how we ship, and where we work — company positioning, engineering process, and how GDPR, HIPAA and SOC 2 requirements are considered in design (not a certification claim).
+- [Our Work](https://www.zetsapp.com/case-studies): Platforms described by sector, problem and what was built; clients are not named without permission.
+- [Partners](https://www.zetsapp.com/partners): RFP bid support and delivery for agencies and IT firms.
+- [Security](https://www.zetsapp.com/security): Security practices and vulnerability reporting.
 
 ## ZetsApp flagship platforms (built and run by ZetsApp engineers)
 - [EduVista AI School Suite](https://www.zetsapp.com/software/educare-school-erp): school ERP with AI 360 learning; admissions, fees with UPI, QR-verified certificates, mark entry, role dashboards for admin, parent, student and teacher, AI lesson plans and question papers.
@@ -81,7 +91,7 @@ ZetsApp helps businesses **build**, **buy**, and **compare** software:
 - [Education & School Software Development Company](https://www.zetsapp.com/services/education-software-development): ZetsApp builds school ERP, student information systems, LMS, and education apps — admissions, fees, attendance, exams.
 - [Enterprise Software Development Company](https://www.zetsapp.com/services/enterprise-software-development): ZetsApp builds secure, scalable enterprise software — ERP, CRM, workflow, and integration platforms — engineered for compliance.
 - [Fintech Software Development Company](https://www.zetsapp.com/services/fintech-software-development): ZetsApp builds secure fintech software and apps — digital banking, payments, lending, wallets, and trading platforms — engineered for compliance.
-- [Healthcare Software Development Company](https://www.zetsapp.com/services/healthcare-software-development): ZetsApp builds HIPAA-compliant healthcare software — EHR/EMR, telehealth, practice management, and medical apps — engineered for security.
+- [Healthcare Software Development Company](https://www.zetsapp.com/services/healthcare-software-development): ZetsApp builds healthcare software (EHR/EMR, telehealth, practice management, patient apps) with safeguards that support HIPAA requirements.
 - [Hire Dedicated Developers](https://www.zetsapp.com/services/hire-dedicated-developers): Hire dedicated developers from ZetsApp — vetted React, Angular, .NET, Node, Python, Flutter, and AI engineers. Flexible monthly contracts.
 - [Hire .NET Developers](https://www.zetsapp.com/services/hire-dotnet-developers): Hire dedicated .NET / C# developers from ZetsApp — senior ASP.NET Core, Blazor, and Azure engineers for secure.
 - [Hire Flutter Developers](https://www.zetsapp.com/services/hire-flutter-developers): Hire dedicated Flutter developers from ZetsApp — senior engineers building one beautiful codebase for iOS and Android. Fast.
@@ -94,23 +104,30 @@ ZetsApp helps businesses **build**, **buy**, and **compare** software:
 - [UI/UX Design Services](https://www.zetsapp.com/services/ui-ux-design-services): ZetsApp delivers UI/UX design services — user research, wireframes, interactive prototypes, and design systems that make software intuitive.
 - [Contact / Hire Us](https://www.zetsapp.com/contact): Start a project or request a quote.
 
-## Regional Presence
+## Regions served
 - [Software Development in Dubai / UAE](https://www.zetsapp.com/locations/dubai): DIFC / DMCC / IFZA-friendly, UAE-hour delivery, AED or USD invoicing.
 - [Software Development in London / UK / EU](https://www.zetsapp.com/locations/london): GDPR-safe, EU-region hosting, IR35-friendly contracting.
 - [Custom Software Development in the USA](https://www.zetsapp.com/locations/united-states): HIPAA and SOC 2-aware, US-hour overlap, W-9 supplier, USD invoicing.
 
 ## Software Directory
-- [Browse all software](https://www.zetsapp.com/software): 110+ ZetsApp business software products — compare by category, pricing, deployment, and reviews.
-- [AI Software](https://www.zetsapp.com/software/category/artificial-intelligence): AI writing, chatbots, image generation, and LLM platforms.
-- [HR Software](https://www.zetsapp.com/software/category/hr-software)
-- [CRM Software](https://www.zetsapp.com/software/category/crm)
-- [ERP Software](https://www.zetsapp.com/software/category/erp): Including Volaxin maritime ERP and ChartExec chartering.
-- [Education Software](https://www.zetsapp.com/software/category/education): Including Scholaris AI School ERP.
+- [Browse all software](https://www.zetsapp.com/software): Which ZetsApp product fits which problem, with features, deployment and fit guidance.
+- [Customer Service Software](https://www.zetsapp.com/software/category/customer-service): AI receptionists, chatbots, booking and field service compared.
+- [AI Receptionist Software](https://www.zetsapp.com/software/category/customer-service/ai-receptionist): AI receptionist vs AI call assistant, with demo questions.
+- [CRM Software](https://www.zetsapp.com/software/category/crm): Types of CRM and how to run a fair trial.
+- [Construction Software](https://www.zetsapp.com/software/category/construction): Construction ERP vs field service software.
+- [ERP Software](https://www.zetsapp.com/software/category/erp): Full ERP or a focused operations system, and how to stage a rollout.
+- [Education Software](https://www.zetsapp.com/software/category/education): School ERP, LMS and learning apps compared.
 - [Web Apps](https://www.zetsapp.com/web-apps)
 - [Mobile Apps](https://www.zetsapp.com/mobile-apps)
 
 ## Free Tools
-- [All Tools](https://www.zetsapp.com/tools): Calculators and utilities across finance, real estate, healthcare, construction, AI, and developer tools.
+- [All Tools](https://www.zetsapp.com/tools): Seven free tools, with a table showing which question each one answers.
+- [AI Citation Audit](https://www.zetsapp.com/tools/ai-citation-audit): Checks whether AI assistants can reach, read and quote a page.
+- [E-E-A-T Signal Checker](https://www.zetsapp.com/tools/eeat-signal-checker): Finds missing experience, expertise and trust signals in a text.
+- [Visual Sitemap Generator](https://www.zetsapp.com/tools/sitemap-generator): Plans site structure with simple wireframes.
+- [AI Ethics & Data Statement Generator](https://www.zetsapp.com/tools/ai-disclaimer-generator): Drafts an AI usage statement for review.
+- [Missed Call Revenue Calculator](https://www.zetsapp.com/tools/missed-call-revenue-calculator): Estimates the cost of unanswered calls.
+- [Equipment Downtime Cost Calculator](https://www.zetsapp.com/tools/equipment-downtime-cost-calculator): Estimates the yearly cost of breakdowns.
 - [Website Security Audit](https://www.zetsapp.com/tools/website-security-audit): Free passive scan of any website — TLS/SSL certificate, HSTS, Content-Security-Policy, clickjacking, cookies, CORS, mixed content, vulnerable JavaScript libraries, SPF, DMARC, CAA, DNSSEC and security.txt — graded A+ to F with a downloadable branded PDF report and server-specific fixes.
 
 ## Buyer guides (2026)
